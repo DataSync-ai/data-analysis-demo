@@ -1,0 +1,15 @@
+# dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# production
+.next
+out
+
+# misc
+.DS_Store
+.git
+.gitignore
+docker-compose.yml
+Dockerfile
